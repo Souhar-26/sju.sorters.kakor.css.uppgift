@@ -78,7 +78,7 @@ a:hover {
   box-sizing: border-box;
   margin: 20px auto;
   padding: 24px;
-  background-color: rgba(234, 212, 212, 0.6);
+  background-color: rgba(245, 238, 230, 0.6);
   border-radius: 8px;
 }
 .intro-box {
@@ -304,9 +304,9 @@ a:hover {
 /* Huvudinnehållet på sidan. */
 main {
   padding: 24px;
-  /* Huvudinnehållet får en gråvit ton över bakgrundsbilden. */
+  /* Huvudinnehållet får en varm gråvit ton över bakgrundsbilden. */
   background:
-    linear-gradient(rgba(150, 145, 145, 0.95), rgba(227, 226, 226, 0.9)),
+    linear-gradient(rgba(172, 162, 154, 0.95), rgba(236, 232, 226, 0.9)),
     url("../images/lauren.jpg") center / cover;
 }
 /* Skapar extra mellanrum mellan de fullständiga recepten. */
@@ -321,7 +321,7 @@ main li {
   font-size: 1.25rem;
 }
 main > article {
-  background-color: rgba(234, 212, 212, 0.6);
+  background-color: rgba(245, 238, 230, 0.45);
   border-radius: 8px;
   padding: 24px;
 }
