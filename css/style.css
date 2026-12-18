@@ -79,7 +79,7 @@ a:hover {
   box-sizing: border-box;
   margin: 20px auto;
   padding: 24px;
-  background-color: rgba(245, 238, 230, 0.6);
+  background-color: rgba(199, 185, 185, 0.6);
   border-radius: 8px;
 }
 .intro-box {
@@ -322,7 +322,7 @@ main li {
   font-size: 1.25rem;
 }
 main > article {
-  background-color: rgba(245, 238, 230, 0.45);
+  background-color: rgba(199, 185, 185, 0.45);
   border-radius: 8px;
   padding: 24px;
 }
