@@ -398,7 +398,7 @@ main > article {
   grid-area: title;
   justify-self: start;
   margin: 0;
-  font-size: 1.35rem;
+  font-size: 1.2rem;
   color: #000;
 }
 .recipe-card .rating {
