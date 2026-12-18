@@ -307,7 +307,7 @@ main {
   padding: 24px;
   /* Huvudinnehållet får en varm gråvit ton över bakgrundsbilden. */
   background:
-    linear-gradient(rgba(172, 162, 154, 0.95), rgba(236, 232, 226, 0.9)),
+    linear-gradient(rgba(172, 162, 154, 0.9), rgba(236, 232, 226, 0.85)),
     url("../images/lauren.jpg") center / cover;
 }
 /* Skapar extra mellanrum mellan de fullständiga recepten. */
