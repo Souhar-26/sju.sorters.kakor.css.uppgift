@@ -345,6 +345,8 @@ main > article {
 .recipe-card {
   display: flex;
   flex-direction: column;
+  background-color: #fff;
+  border-radius: 8px;
   /* Gap skapar jämnt avstånd mellan kortets innehåll. */
   gap: 8px;
   padding: 16px;
@@ -354,6 +356,11 @@ main > article {
 }
 .recipe-card a {
   font-weight: bold;
+}
+.recipe-card,
+.recipe-card h2,
+.recipe-card a {
+  color: #000;
 }
 .recipe-card img {
   width: 100%;
