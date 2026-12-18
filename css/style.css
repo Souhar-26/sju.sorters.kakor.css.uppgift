@@ -346,57 +346,71 @@ main > article {
 }
 .recipe-card {
   position: relative;
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-areas: "content";
+  grid-template-columns: minmax(0, 1fr);
+  align-content: end;
+  align-items: center;
   min-height: 360px;
+  padding: 0;
   background-color: #fff;
   border-radius: 8px;
   overflow: hidden;
 }
-.recipe-card p:not(.rating) {
-  font-size: 1.25rem;
-  margin: 0;
-  padding: 8px 12px;
+.recipe-card-content {
   position: relative;
   z-index: 1;
-  align-self: flex-start;
+  display: grid;
+  grid-area: content;
+  grid-template-areas:
+    "title description"
+    "link rating";
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: center;
+  gap: 6px 10px;
+  min-width: 0;
+  width: 100%;
   box-sizing: border-box;
-  max-width: 100%;
-  width: fit-content;
-  border-radius: 6px;
-  background-color: rgba(255, 255, 255, 0.94);
-}
-.recipe-card a {
-  align-self: flex-start;
-  font-weight: bold;
   padding: 8px 12px;
-  position: relative;
-  z-index: 1;
-  border-radius: 6px;
+  border-radius: 8px;
   background-color: rgba(255, 255, 255, 0.94);
 }
-.recipe-card,
-.recipe-card h2,
+.recipe-card p:not(.rating) {
+  grid-area: description;
+  min-width: 0;
+  font-size: 1rem;
+  margin: 0;
+  box-sizing: border-box;
+}
 .recipe-card a {
+  grid-area: link;
+  justify-self: start;
+  font-weight: bold;
   color: #000;
 }
 .recipe-card h2 {
-  position: relative;
-  z-index: 1;
-  margin: auto 0 0;
-  padding: 8px 12px;
-  align-self: flex-start;
-  border-radius: 6px;
-  background-color: rgba(255, 255, 255, 0.94);
+  grid-area: title;
+  justify-self: start;
+  margin: 0;
+  color: #000;
 }
 .recipe-card .rating {
-  position: relative;
-  z-index: 1;
-  align-self: flex-start;
+  grid-area: rating;
+  justify-self: end;
   margin: 0;
-  padding: 8px 12px;
-  border-radius: 6px;
-  background-color: rgba(255, 255, 255, 0.94);
+}
+@media (max-width: 600px) {
+  .recipe-card-content {
+    grid-template-areas:
+      "title title"
+      "description description"
+      "link rating";
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .recipe-card-content h2,
+  .recipe-card-content a {
+    justify-self: start;
+  }
 }
 .recipe-card img {
   position: absolute;
