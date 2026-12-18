@@ -2,6 +2,7 @@
 /* Grundstil för sidan. */
 body {
   margin: 0;
+  color: #000;
   /* Ett vänligt och lättläst typsnitt ger sidan en varm känsla. */
   font-family: "Trebuchet MS", "Segoe UI", sans-serif;
   /* Bakgrunden använder ett vit överdrag över bilden så texten blir lättare att läsa. */
@@ -19,14 +20,14 @@ body#topp .hero h1 {
 }
 h2 {
   font-size: 1.6rem;
-  color: #080808;
+  color: #000;
 }
 h3 {
   font-size: 1.2rem;
-  color: #080808;
+  color: #000;
 }
 a {
-  color: #212529;
+  color: #000;
   /* Textdekorationen tas bort så länkarna får en renare utformning. */
   text-decoration: none;
 }
@@ -171,11 +172,11 @@ a:hover {
 }
 
 .navbar .recipe-dropdown-menu a {
-  color: #111111;
+  color: #000;
 }
 .recipe-dropdown-menu a {
   padding: 8px;
-  color: #212529;
+  color: #000;
 }
 /* Sökfältet får rund kant och samma typsnitt som resten av sidan. */
 .recipe-search input {
@@ -259,7 +260,7 @@ a:hover {
   font-size: 1.25rem;
 }
 .recipe-dropdown-menu a {
-  color: #212529;
+  color: #000;
 }
 .recipe-search {
   margin: 0;
@@ -407,7 +408,9 @@ main > article {
   margin: 0;
 }
 .intro-box summary:hover .read-more,
-.intro-box summary:focus-visible .read-more {
+.intro-box summary:hover .read-less,
+.intro-box summary:focus-visible .read-more,
+.intro-box summary:focus-visible .read-less {
   color: #0d6efd;
   text-shadow: none;
 }
@@ -498,11 +501,11 @@ footer {
   margin: 80px 20px 20px;
   padding: 24px;
   background-color: rgba(199, 185, 185, 0.8);
-  color: rgb(6, 6, 6);
+  color: #000;
   border-radius: 8px;
 }
 footer a {
-  color: rgb(109, 16, 239);
+  color: #000;
 }
 /* Sociala medier-ikoner i sidfoten. */
 .social-icon {
