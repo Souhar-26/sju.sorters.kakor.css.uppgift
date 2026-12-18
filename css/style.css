@@ -442,6 +442,7 @@ main > article {
 .recipes-area > p {
   font-size: 1.25rem;
   font-weight: normal;
+  color: #000;
   margin-bottom: 32px;
 }
 
