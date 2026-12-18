@@ -364,7 +364,7 @@ main > article {
   grid-area: content;
   grid-template-areas:
     "title description"
-    "link rating";
+    "rating link";
   grid-template-columns: max-content minmax(0, 1fr);
   align-items: center;
   gap: 6px 10px;
@@ -384,9 +384,14 @@ main > article {
 }
 .recipe-card a {
   grid-area: link;
-  justify-self: start;
+  justify-self: end;
   font-weight: bold;
   color: #000;
+}
+.recipe-card-content a:hover,
+.recipe-card-content a:focus-visible {
+  color: #0d6efd;
+  text-shadow: 0 0 6px rgba(13, 110, 253, 0.8), 0 0 12px rgba(13, 110, 253, 0.5);
 }
 .recipe-card h2 {
   grid-area: title;
@@ -404,12 +409,14 @@ main > article {
     grid-template-areas:
       "title title"
       "description description"
-      "link rating";
+      "rating link";
     grid-template-columns: minmax(0, 1fr) auto;
   }
-  .recipe-card-content h2,
-  .recipe-card-content a {
+  .recipe-card-content h2 {
     justify-self: start;
+  }
+  .recipe-card-content a {
+    justify-self: end;
   }
 }
 .recipe-card img {
