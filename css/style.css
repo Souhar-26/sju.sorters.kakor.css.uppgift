@@ -33,7 +33,7 @@ a {
 }
 /* Hover gör länken blå och tydligare att klicka. */
 a:hover {
-  color: #084298;
+  color: #001c46;
 }
 /* Stor bild och rubrik högst upp på sidan. */
 .hero {
@@ -186,8 +186,14 @@ a:hover {
   padding: 0.5rem 0.75rem;
   border: 1px solid #6b625a;
   border-radius: 20px;
+  background-color: #fff;
+  color: #000;
   font: inherit;
   max-width: 100%;
+}
+.recipe-search input::placeholder {
+  color: #555;
+  opacity: 1;
 }
 /* Placerar navigeringen högst upp i sidhuvudet och ordnar innehållet på en rad. */
 .topnav {
@@ -200,6 +206,10 @@ a:hover {
   justify-content: flex-end;
   align-items: center;
   gap: 20px;
+  box-sizing: border-box;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background-color: rgba(0, 0, 0, 0.75);
 }
 /* Ger menyns sista element, inloggningsknappen, avstånd till högerkanten. */
 .topnav > :last-child {
@@ -399,7 +409,7 @@ main > article {
 }
 .recipe-card-content a:hover,
 .recipe-card-content a:focus-visible {
-  color: #084298;
+  color: #001c46;
   text-shadow: none;
 }
 .recipe-card h2 {
@@ -418,7 +428,7 @@ main > article {
 .intro-box summary:hover .read-less,
 .intro-box summary:focus-visible .read-more,
 .intro-box summary:focus-visible .read-less {
-  color: #084298;
+  color: #001c46;
   text-shadow: none;
 }
 @media (max-width: 600px) {
