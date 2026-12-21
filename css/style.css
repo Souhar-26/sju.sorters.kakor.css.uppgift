@@ -61,13 +61,9 @@ a:hover {
   transform: translate(-50%, -50%);
   max-width:none;
   white-space: nowrap;
-  padding: 0.1em 0.3em;
-  border-radius: 0.15em;
-  background-color: rgba(0, 0, 0, 0.75);
   color: white;
   font-size: 4rem;
   text-align: center;
-  text-shadow: 0 2px 6px black;
 }
 /* Introduktionstext och ruta. */
 .intro-box p,
@@ -510,6 +506,17 @@ article#drommar figure img {
 .recipe-dropdown-menu a:hover {
   color: #212529;
   text-shadow: 0 0 6px rgb(198, 198, 229), 0 0 12px blue;
+}
+.hero h1,
+.site-title,
+.navbar-right > a,
+.navbar-links > a,
+.recipe-dropdown > summary,
+.navbar-right > a:hover,
+.navbar-links > a:hover,
+.recipe-dropdown > summary:hover {
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+    -1px 1px 0 #000, 1px 1px 0 #000;
 }
 
 /* Sidfotens utseende. */
