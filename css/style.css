@@ -404,7 +404,7 @@ main > article {
 .recipe-card-content a:hover,
 .recipe-card-content a:focus-visible {
   color: #001c46;
-  text-shadow: none;
+  text-shadow: 0 0 6px rgb(198, 198, 229), 0 0 12px blue;
 }
 .recipe-card h2 {
   grid-area: title;
@@ -423,7 +423,7 @@ main > article {
 .intro-box summary:focus-visible .read-more,
 .intro-box summary:focus-visible .read-less {
   color: #001c46;
-  text-shadow: none;
+  text-shadow: 0 0 6px rgb(198, 198, 229), 0 0 12px blue;
 }
 @media (max-width: 600px) {
   .recipe-card-content {
@@ -488,6 +488,11 @@ article figure img {
 article a[href="index.html#topp"] {
   font-weight: bold;
 }
+article a[href="index.html#topp"]:hover,
+article a[href="index.html#topp"]:focus-visible {
+  color: #001c46;
+  text-shadow: 0 0 6px rgb(198, 198, 229), 0 0 12px blue;
+}
 article#drommar figure img {
   aspect-ratio: 4 / 3;
   object-fit: cover;
@@ -510,14 +515,20 @@ article#drommar figure img {
 .navbar-right > a,
 .navbar-links > a,
 .recipe-dropdown > summary,
-.login-button,
+.login-button {
+  text-shadow: -2px -2px 0 #000, 0 -2px 0 #000, 2px -2px 0 #000,
+    -2px 0 0 #000, 2px 0 0 #000,
+    -2px 2px 0 #000, 0 2px 0 #000, 2px 2px 0 #000;
+}
+.site-title:hover,
 .navbar-right > a:hover,
 .navbar-links > a:hover,
 .recipe-dropdown > summary:hover,
 .login-button:hover {
   text-shadow: -2px -2px 0 #000, 0 -2px 0 #000, 2px -2px 0 #000,
     -2px 0 0 #000, 2px 0 0 #000,
-    -2px 2px 0 #000, 0 2px 0 #000, 2px 2px 0 #000;
+    -2px 2px 0 #000, 0 2px 0 #000, 2px 2px 0 #000,
+    0 0 6px rgb(198, 198, 229), 0 0 12px blue;
 }
 
 /* Sidfotens utseende. */
