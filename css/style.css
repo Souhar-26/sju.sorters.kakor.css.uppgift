@@ -205,7 +205,6 @@ a:hover {
   box-sizing: border-box;
   padding: 8px 12px;
   border-radius: 8px;
-  background-color: rgba(0, 0, 0, 0.75);
 }
 /* Ger menyns sista element, inloggningsknappen, avstånd till högerkanten. */
 .topnav > :last-child {
@@ -223,7 +222,6 @@ a:hover {
   box-sizing: border-box;
   padding: 8px 12px;
   border-radius: 8px;
-  background-color: rgba(0, 0, 0, 0.75);
 }
 .navbar a {
   color: #ede5e5;
