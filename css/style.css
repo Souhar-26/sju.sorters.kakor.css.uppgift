@@ -279,7 +279,7 @@ a:hover {
 /* Knappen för inloggning får rund kant och genomskinlig bakgrund. */
 .login-button {
   padding: 0.5rem 0.8rem;
-  border: 1px solid #ede5e5;
+  border: 2px solid #000;
   border-radius: 20px;
   background: transparent;
   color: #ede5e5;
@@ -510,11 +510,14 @@ article#drommar figure img {
 .navbar-right > a,
 .navbar-links > a,
 .recipe-dropdown > summary,
+.login-button,
 .navbar-right > a:hover,
 .navbar-links > a:hover,
-.recipe-dropdown > summary:hover {
-  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
-    -1px 1px 0 #000, 1px 1px 0 #000;
+.recipe-dropdown > summary:hover,
+.login-button:hover {
+  text-shadow: -2px -2px 0 #000, 0 -2px 0 #000, 2px -2px 0 #000,
+    -2px 0 0 #000, 2px 0 0 #000,
+    -2px 2px 0 #000, 0 2px 0 #000, 2px 2px 0 #000;
 }
 
 /* Sidfotens utseende. */
