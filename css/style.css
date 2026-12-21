@@ -418,6 +418,14 @@ main > article {
   justify-self: end;
   margin: 0;
 }
+.intro-box summary .read-more,
+.intro-box summary .read-less,
+article a[href="index.html#topp"] {
+  color: #fff;
+  text-shadow: -2px -2px 0 #000, 0 -2px 0 #000, 2px -2px 0 #000,
+    -2px 0 0 #000, 2px 0 0 #000,
+    -2px 2px 0 #000, 0 2px 0 #000, 2px 2px 0 #000;
+}
 .intro-box summary:hover .read-more,
 .intro-box summary:hover .read-less,
 .intro-box summary:focus-visible .read-more,
