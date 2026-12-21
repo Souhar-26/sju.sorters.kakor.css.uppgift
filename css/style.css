@@ -507,18 +507,19 @@ article#drommar figure img {
 }
 
 /* Färg vid hovring över meny- och receptlänkar. */
-.topnav .site-title:hover,
-.navbar .site-title:hover,
-.navbar-right > a:hover,
+.navbar-right > a:not(.site-title):hover,
 .navbar-links > a:hover,
-.recipe-dropdown summary:hover,
+.recipe-dropdown > summary:hover,
 .login-button:hover {
-  color: #0000b4;
+  text-shadow: -2px -2px 0 #000, 0 -2px 0 #000, 2px -2px 0 #000,
+    -2px 0 0 #000, 2px 0 0 #000,
+    -2px 2px 0 #000, 0 2px 0 #000, 2px 2px 0 #000,
+    0 0 6px rgb(198, 198, 229), 0 0 12px blue;
 }
 .topnav .recipe-dropdown-menu a:hover,
 .navbar .recipe-dropdown-menu a:hover {
-  color: #003278;
-  text-shadow: none;
+  color: #000;
+  text-shadow: 0 0 6px rgb(198, 198, 229), 0 0 12px blue;
 }
 .hero h1,
 .site-title,
