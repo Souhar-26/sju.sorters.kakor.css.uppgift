@@ -279,7 +279,7 @@ a:hover {
 /* Knappen för inloggning får rund kant och genomskinlig bakgrund. */
 .login-button {
   padding: 0.5rem 0.8rem;
-  border: 2px solid #000;
+  border: 1px solid #ede5e5;
   border-radius: 20px;
   background: transparent;
   color: #ede5e5;
