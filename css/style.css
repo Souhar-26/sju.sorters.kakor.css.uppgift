@@ -403,7 +403,7 @@ main > article {
 }
 .recipe-card-content a:hover,
 .recipe-card-content a:focus-visible {
-  color: #003278;
+  color: #0000b4;
   text-shadow: none;
 }
 .recipe-card h2 {
@@ -422,7 +422,7 @@ main > article {
 .intro-box summary:hover .read-less,
 .intro-box summary:focus-visible .read-more,
 .intro-box summary:focus-visible .read-less {
-  color: #003278;
+  color: #0000b4;
   text-shadow: none;
 }
 @media (max-width: 600px) {
@@ -490,7 +490,7 @@ article a[href="index.html#topp"] {
 }
 article a[href="index.html#topp"]:hover,
 article a[href="index.html#topp"]:focus-visible {
-  color: #003278;
+  color: #0000b4;
   text-shadow: none;
 }
 article#drommar figure img {
